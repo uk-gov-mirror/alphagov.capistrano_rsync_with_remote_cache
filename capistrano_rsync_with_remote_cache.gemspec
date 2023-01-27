@@ -8,7 +8,6 @@ Gem::Specification.new do |spec|
   spec.authors          = ['Patrick Reagan', 'Mark Cornick']
   spec.email            = ['patrick.reagan@viget.com']
 
-  spec.has_rdoc         = true
   spec.extra_rdoc_files = %w(README.rdoc)
   spec.rdoc_options     = %w(--main README.rdoc)
   spec.summary          = "A deployment strategy for Capistrano 2.0 which combines rsync with a remote cache, allowing fast deployments from SCM servers behind firewalls."
