@@ -38,7 +38,7 @@ module Capistrano
 
         def update_remote_cache
           finder_options = {:except => { :no_release => true }}
-          find_servers(finder_options).each {|s| sync_source_to(s) }
+          find_servers(**finder_options).each {|s| sync_source_to(s) }
         end
 
         def copy_remote_cache
