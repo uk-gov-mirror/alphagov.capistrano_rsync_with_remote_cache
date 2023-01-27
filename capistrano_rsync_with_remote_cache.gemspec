@@ -4,7 +4,7 @@ $LOAD_PATH.unshift(lib) unless $LOAD_PATH.include?(lib)
 
 Gem::Specification.new do |spec|
   spec.name             = 'capistrano_rsync_with_remote_cache'
-  spec.version          = '2.4.0govuk2'
+  spec.version          = '2.4.2govuk1'
   spec.authors          = ['Patrick Reagan', 'Mark Cornick']
   spec.email            = ['patrick.reagan@viget.com']
 
